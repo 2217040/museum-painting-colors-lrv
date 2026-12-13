@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24303543.svg)](https://doi.org/10.5281/zenodo.24303543)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-7,032 colors extracted from 1,173 public-domain paintings in the collections of
+8,345 colors extracted from 1,392 public-domain paintings in the collections of
 **The Metropolitan Museum of Art** and **The Art Institute of Chicago**, with
 perceptual color data (CIELAB, LCh) and **Light Reflectance Value (LRV)** for
 every color — the same metric interior and exterior paint brands print on
