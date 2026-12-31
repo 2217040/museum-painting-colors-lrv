@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:27:05+00:00",
+ "generated_at": "2026-12-30T16:20:48+00:00",
  "paintings": [
   {
    "slug": "vermeer-young-woman-with-a-water-pitcher",
@@ -77670,6 +77670,594 @@
      "lrv": 18.12,
      "share_pct": 1.6,
      "family": "red"
+    }
+   ]
+  },
+  {
+   "slug": "sanchez-crucifixion",
+   "title": "Crucifixion",
+   "artist": "María Josefa Sánchez",
+   "date": "1646",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/242449",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/774c1cdd-74f5-dadf-8e84-143410cc7119/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/sanchez-crucifixion/",
+   "colors": [
+    {
+     "hex": "#E8E8E8",
+     "lrv": 80.7,
+     "share_pct": 77.8,
+     "family": "white"
+    },
+    {
+     "hex": "#3F2118",
+     "lrv": 2.21,
+     "share_pct": 11.4,
+     "family": "brown"
+    },
+    {
+     "hex": "#6C5841",
+     "lrv": 10.55,
+     "share_pct": 3.3,
+     "family": "brown"
+    },
+    {
+     "hex": "#A39277",
+     "lrv": 29.68,
+     "share_pct": 2.9,
+     "family": "beige"
+    },
+    {
+     "hex": "#BDB8A5",
+     "lrv": 47.82,
+     "share_pct": 2.9,
+     "family": "beige"
+    },
+    {
+     "hex": "#E9D1AE",
+     "lrv": 65.98,
+     "share_pct": 1.8,
+     "family": "yellow"
+    }
+   ]
+  },
+  {
+   "slug": "bonington-view-on-the-grounds-of-a-villa-near-florence",
+   "title": "View on the Grounds of a Villa near Florence",
+   "artist": "Richard Parkes Bonington",
+   "date": "1826",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/185775",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/26421d10-27fc-e656-613d-12f4f2a20381/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/bonington-view-on-the-grounds-of-a-villa-near-florence/",
+   "colors": [
+    {
+     "hex": "#FDDE94",
+     "lrv": 75.27,
+     "share_pct": 34.3,
+     "family": "yellow"
+    },
+    {
+     "hex": "#D3B684",
+     "lrv": 48.97,
+     "share_pct": 27.0,
+     "family": "yellow"
+    },
+    {
+     "hex": "#5F4922",
+     "lrv": 7.31,
+     "share_pct": 17.4,
+     "family": "brown"
+    },
+    {
+     "hex": "#8C722E",
+     "lrv": 17.81,
+     "share_pct": 12.2,
+     "family": "olive"
+    },
+    {
+     "hex": "#BB9936",
+     "lrv": 33.62,
+     "share_pct": 6.6,
+     "family": "yellow"
+    },
+    {
+     "hex": "#7289A4",
+     "lrv": 24.15,
+     "share_pct": 2.6,
+     "family": "blue"
+    }
+   ]
+  },
+  {
+   "slug": "kay-khosrow-crosses-the-sea-of-zareh-on-his-way-to-china-a-scene-from-the-shahn",
+   "title": "Kay Khosrow Crosses the Sea of Zareh on His Way to China, a scene from the Shahnama of Firdausi",
+   "artist": "",
+   "date": "Safavid dynasty (1501–1722), about 1550",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/93923",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/d445a00c-33f4-f652-f775-25cf9eed8957/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/kay-khosrow-crosses-the-sea-of-zareh-on-his-way-to-china-a-scene-from-the-shahn/",
+   "colors": [
+    {
+     "hex": "#E2D0A9",
+     "lrv": 64.15,
+     "share_pct": 33.6,
+     "family": "yellow"
+    },
+    {
+     "hex": "#DECA9F",
+     "lrv": 60.28,
+     "share_pct": 31.2,
+     "family": "yellow"
+    },
+    {
+     "hex": "#796B48",
+     "lrv": 15.05,
+     "share_pct": 21.8,
+     "family": "olive"
+    },
+    {
+     "hex": "#C9A96F",
+     "lrv": 41.94,
+     "share_pct": 10.7,
+     "family": "yellow"
+    },
+    {
+     "hex": "#A76B41",
+     "lrv": 19.11,
+     "share_pct": 1.3,
+     "family": "orange"
+    },
+    {
+     "hex": "#819EB8",
+     "lrv": 32.58,
+     "share_pct": 1.3,
+     "family": "blue"
+    }
+   ]
+  },
+  {
+   "slug": "giovanni-the-assassination-and-funeral-of-julius-caesar",
+   "title": "The Assassination and Funeral of Julius Caesar",
+   "artist": "Workshop of Apollonio di Giovanni",
+   "date": "1455/60",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/47599",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/5f07e1e0-cc29-29b3-a746-994589acea56/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/giovanni-the-assassination-and-funeral-of-julius-caesar/",
+   "colors": [
+    {
+     "hex": "#6E4E36",
+     "lrv": 9.03,
+     "share_pct": 41.7,
+     "family": "brown"
+    },
+    {
+     "hex": "#DCBA9F",
+     "lrv": 52.84,
+     "share_pct": 21.0,
+     "family": "yellow"
+    },
+    {
+     "hex": "#2C191A",
+     "lrv": 1.31,
+     "share_pct": 14.8,
+     "family": "brown"
+    },
+    {
+     "hex": "#B46E2C",
+     "lrv": 21.04,
+     "share_pct": 12.0,
+     "family": "orange"
+    },
+    {
+     "hex": "#DA9F56",
+     "lrv": 40.38,
+     "share_pct": 7.5,
+     "family": "yellow"
+    },
+    {
+     "hex": "#A62013",
+     "lrv": 9.19,
+     "share_pct": 2.9,
+     "family": "red"
+    }
+   ]
+  },
+  {
+   "slug": "younger-the-abduction-of-europa",
+   "title": "The Abduction of Europa",
+   "artist": "David Teniers the Younger",
+   "date": "1654–56",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/111647",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/ecc57db2-c119-fa97-9c40-f865607d0e9e/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/younger-the-abduction-of-europa/",
+   "colors": [
+    {
+     "hex": "#5B4535",
+     "lrv": 6.74,
+     "share_pct": 28.2,
+     "family": "brown"
+    },
+    {
+     "hex": "#7A573E",
+     "lrv": 11.3,
+     "share_pct": 19.0,
+     "family": "brown"
+    },
+    {
+     "hex": "#E6C09A",
+     "lrv": 56.86,
+     "share_pct": 18.4,
+     "family": "yellow"
+    },
+    {
+     "hex": "#D5AE83",
+     "lrv": 46.06,
+     "share_pct": 18.3,
+     "family": "yellow"
+    },
+    {
+     "hex": "#A47A51",
+     "lrv": 22.41,
+     "share_pct": 14.9,
+     "family": "brown"
+    },
+    {
+     "hex": "#C9995B",
+     "lrv": 35.96,
+     "share_pct": 1.2,
+     "family": "yellow"
+    }
+   ]
+  },
+  {
+   "slug": "andia-saints-apollonia-barbara-and-agatha",
+   "title": "Saints Apollonia, Barbara, and Agatha",
+   "artist": "Master Alejo (Alejo Andía?)",
+   "date": "1490–1500",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/80570",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/03bdfb47-020e-7108-5a72-81a73b58dac9/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/andia-saints-apollonia-barbara-and-agatha/",
+   "colors": [
+    {
+     "hex": "#805B30",
+     "lrv": 12.29,
+     "share_pct": 45.9,
+     "family": "brown"
+    },
+    {
+     "hex": "#2C2A25",
+     "lrv": 2.32,
+     "share_pct": 21.3,
+     "family": "black"
+    },
+    {
+     "hex": "#9E7138",
+     "lrv": 19.37,
+     "share_pct": 17.8,
+     "family": "brown"
+    },
+    {
+     "hex": "#D19E57",
+     "lrv": 38.7,
+     "share_pct": 8.6,
+     "family": "yellow"
+    },
+    {
+     "hex": "#8D2E18",
+     "lrv": 7.68,
+     "share_pct": 3.3,
+     "family": "red"
+    },
+    {
+     "hex": "#F5C174",
+     "lrv": 58.82,
+     "share_pct": 3.2,
+     "family": "yellow"
+    }
+   ]
+  },
+  {
+   "slug": "stevens-at-the-railway-station",
+   "title": "At the Railway Station",
+   "artist": "Alfred Stevens",
+   "date": "c. 1874",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/39496",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/2ba51712-835e-c17c-5f48-240bc76561a0/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/stevens-at-the-railway-station/",
+   "colors": [
+    {
+     "hex": "#1F150E",
+     "lrv": 0.86,
+     "share_pct": 74.4,
+     "family": "brown"
+    },
+    {
+     "hex": "#4E2719",
+     "lrv": 3.14,
+     "share_pct": 11.5,
+     "family": "red"
+    },
+    {
+     "hex": "#554420",
+     "lrv": 6.17,
+     "share_pct": 6.6,
+     "family": "brown"
+    },
+    {
+     "hex": "#7C602E",
+     "lrv": 12.85,
+     "share_pct": 3.5,
+     "family": "brown"
+    },
+    {
+     "hex": "#774227",
+     "lrv": 7.97,
+     "share_pct": 2.3,
+     "family": "brown"
+    },
+    {
+     "hex": "#E6CA94",
+     "lrv": 61.2,
+     "share_pct": 1.6,
+     "family": "yellow"
+    }
+   ]
+  },
+  {
+   "slug": "unknown-woman-in-black",
+   "title": "Woman in Black",
+   "artist": "Artist unknown",
+   "date": "1820–40",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/150991",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/fed50acc-d411-5ff6-2be0-e8cabf8f3eb3/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/unknown-woman-in-black/",
+   "colors": [
+    {
+     "hex": "#040E05",
+     "lrv": 0.35,
+     "share_pct": 71.8,
+     "family": "black"
+    },
+    {
+     "hex": "#999B95",
+     "lrv": 32.38,
+     "share_pct": 9.0,
+     "family": "grey"
+    },
+    {
+     "hex": "#D2DAD2",
+     "lrv": 68.5,
+     "share_pct": 7.1,
+     "family": "grey"
+    },
+    {
+     "hex": "#313521",
+     "lrv": 3.31,
+     "share_pct": 6.6,
+     "family": "green"
+    },
+    {
+     "hex": "#D0A490",
+     "lrv": 41.98,
+     "share_pct": 3.5,
+     "family": "orange"
+    },
+    {
+     "hex": "#B2806C",
+     "lrv": 25.99,
+     "share_pct": 2.0,
+     "family": "red"
+    }
+   ]
+  },
+  {
+   "slug": "lepine-the-courtyard",
+   "title": "The Courtyard",
+   "artist": "Stanislas Lépine",
+   "date": "c. 1880",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/25810",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/fabda58b-7ed5-1af7-92c9-6bf823b71cf5/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/lepine-the-courtyard/",
+   "colors": [
+    {
+     "hex": "#9C8F7C",
+     "lrv": 28.17,
+     "share_pct": 22.8,
+     "family": "beige"
+    },
+    {
+     "hex": "#474636",
+     "lrv": 5.99,
+     "share_pct": 20.8,
+     "family": "brown"
+    },
+    {
+     "hex": "#827261",
+     "lrv": 17.64,
+     "share_pct": 19.7,
+     "family": "beige"
+    },
+    {
+     "hex": "#C8BDA8",
+     "lrv": 51.5,
+     "share_pct": 15.0,
+     "family": "beige"
+    },
+    {
+     "hex": "#E8E1CE",
+     "lrv": 75.46,
+     "share_pct": 12.7,
+     "family": "beige"
+    },
+    {
+     "hex": "#2F2B27",
+     "lrv": 2.48,
+     "share_pct": 9.0,
+     "family": "black"
+    }
+   ]
+  },
+  {
+   "slug": "millet-the-sheepshearers",
+   "title": "The Sheepshearers",
+   "artist": "Jean François Millet",
+   "date": "c. 1857–61",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/81522",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/bd921daa-25ba-3a48-5b30-ad03d8a8bacb/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/millet-the-sheepshearers/",
+   "colors": [
+    {
+     "hex": "#685846",
+     "lrv": 10.37,
+     "share_pct": 32.1,
+     "family": "brown"
+    },
+    {
+     "hex": "#9B886B",
+     "lrv": 25.64,
+     "share_pct": 28.7,
+     "family": "yellow"
+    },
+    {
+     "hex": "#52463B",
+     "lrv": 6.49,
+     "share_pct": 24.8,
+     "family": "brown"
+    },
+    {
+     "hex": "#CEB49B",
+     "lrv": 48.13,
+     "share_pct": 11.5,
+     "family": "beige"
+    },
+    {
+     "hex": "#D1D1BE",
+     "lrv": 62.87,
+     "share_pct": 2.3,
+     "family": "green"
+    },
+    {
+     "hex": "#FBF7DD",
+     "lrv": 92.25,
+     "share_pct": 0.7,
+     "family": "beige"
+    }
+   ]
+  },
+  {
+   "slug": "isenbrant-virgin-and-child",
+   "title": "Virgin and Child",
+   "artist": "Workshop of Adriaen Isenbrant",
+   "date": "c. 1520",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/16305",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/997c1a08-c922-ddd6-2b51-58ac4ddf7ec3/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/isenbrant-virgin-and-child/",
+   "colors": [
+    {
+     "hex": "#282314",
+     "lrv": 1.7,
+     "share_pct": 49.2,
+     "family": "brown"
+    },
+    {
+     "hex": "#342E17",
+     "lrv": 2.75,
+     "share_pct": 17.0,
+     "family": "brown"
+    },
+    {
+     "hex": "#7C5654",
+     "lrv": 11.58,
+     "share_pct": 11.1,
+     "family": "red"
+    },
+    {
+     "hex": "#4B7082",
+     "lrv": 14.7,
+     "share_pct": 8.9,
+     "family": "blue"
+    },
+    {
+     "hex": "#EDB192",
+     "lrv": 51.53,
+     "share_pct": 6.9,
+     "family": "orange"
+    },
+    {
+     "hex": "#BD836C",
+     "lrv": 28.14,
+     "share_pct": 6.9,
+     "family": "red"
+    }
+   ]
+  },
+  {
+   "slug": "gibson-portrait-of-frances-theresa-duchess-of-richmond-1648-1702",
+   "title": "Portrait of Frances Theresa, Duchess of Richmond (1648-1702)",
+   "artist": "Richard Gibson",
+   "date": "c. 1675",
+   "museum": "The Art Institute of Chicago",
+   "museum_url": "https://www.artic.edu/artworks/7167",
+   "license": "Public domain (CC0)",
+   "source_image_url": "https://www.artic.edu/iiif/2/335ca1b9-f5e7-9f49-ee53-9b6d9041fdec/full/1686,/0/default.jpg",
+   "light_pigment_url": "https://lightandpigment.com/art/gibson-portrait-of-frances-theresa-duchess-of-richmond-1648-1702/",
+   "colors": [
+    {
+     "hex": "#3C3F40",
+     "lrv": 4.89,
+     "share_pct": 35.6,
+     "family": "grey"
+    },
+    {
+     "hex": "#403E34",
+     "lrv": 4.78,
+     "share_pct": 34.3,
+     "family": "brown"
+    },
+    {
+     "hex": "#D8D0B9",
+     "lrv": 63.21,
+     "share_pct": 13.2,
+     "family": "beige"
+    },
+    {
+     "hex": "#93886C",
+     "lrv": 24.89,
+     "share_pct": 8.1,
+     "family": "beige"
+    },
+    {
+     "hex": "#706343",
+     "lrv": 12.77,
+     "share_pct": 7.6,
+     "family": "olive"
+    },
+    {
+     "hex": "#A68D56",
+     "lrv": 27.83,
+     "share_pct": 1.2,
+     "family": "yellow"
     }
    ]
   }
